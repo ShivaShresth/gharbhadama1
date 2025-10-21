@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "579743659249",
+    "project_id": "mobileapp-94cb8",
+    "storage_bucket": "mobileapp-94cb8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:579743659249:android:c112f0a111431044fc2550",
+        "android_client_info": {
+          "package_name": "com.example.garbhadama"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHnQWiyNAN5aRTKhpNLVnSQfJ9SR08NQ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:579743659249:android:5ee8a05f7747c013fc2550",
+        "android_client_info": {
+          "package_name": "com.example.garbhadama1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHnQWiyNAN5aRTKhpNLVnSQfJ9SR08NQ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:579743659249:android:ccb04506f7542ca9fc2550",
+        "android_client_info": {
+          "package_name": "com.garbhadama.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHnQWiyNAN5aRTKhpNLVnSQfJ9SR08NQ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
